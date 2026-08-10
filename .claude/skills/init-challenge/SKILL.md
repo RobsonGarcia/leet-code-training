@@ -65,7 +65,7 @@ TODO: dar um exemplo de entrada e a saída esperada.
 </Project>
 ```
 
-**`InitialResolver.cs`** — esqueleto da primeira solução (pode ser força bruta ou a primeira ideia que vier à cabeça):
+**`InitialResolver.cs`** — esqueleto da primeira solução (pode ser força bruta ou a primeira ideia que vier à cabeça). Ajuste o tipo de retorno (`bool`, `int`, uma tupla, etc.) de acordo com o que o problema pede — mas mantenha o parâmetro de entrada `int[] entrada`, que é o que o `Runner.cs` vai passar a cada caso de teste:
 ```csharp
 using LeetCode.Utils;
 
@@ -73,8 +73,8 @@ namespace {Nome};
 
 public static class InitialResolver
 {
-    // TODO: definir a assinatura de entrada/saída de acordo com o problema.
-    public static void Resolver()
+    // TODO: ajustar o tipo de retorno de acordo com o problema (ex.: bool, int, tupla).
+    public static object Resolver(int[] entrada)
     {
         ConsoleStepPrinter.Section("Inicial (primeira ideia)");
 
@@ -101,7 +101,7 @@ TODO: explicar o passo a passo do algoritmo.
 - **Espaço:** TODO
 ```
 
-**`OptimizedResolver.cs`** — esqueleto da versão otimizada:
+**`OptimizedResolver.cs`** — esqueleto da versão otimizada (mesmo tipo de retorno escolhido para `InitialResolver`, mesmo parâmetro `int[] entrada`):
 ```csharp
 using LeetCode.Utils;
 
@@ -109,8 +109,8 @@ namespace {Nome};
 
 public static class OptimizedResolver
 {
-    // TODO: definir a assinatura de entrada/saída de acordo com o problema.
-    public static void Resolver()
+    // TODO: ajustar o tipo de retorno de acordo com o problema (mesmo tipo do InitialResolver).
+    public static object Resolver(int[] entrada)
     {
         ConsoleStepPrinter.Section("Otimizado");
 
@@ -141,7 +141,7 @@ TODO: explicar o passo a passo do algoritmo.
 TODO: explicar por que essa versão é melhor que a `InitialResolver`.
 ```
 
-**`Runner.cs`** — ponto de entrada do desafio, chamado pelo projeto raiz `Runner`:
+**`Runner.cs`** — ponto de entrada do desafio, chamado pelo projeto raiz `Runner`. Deve conter **vários casos de teste** (`int[]`), não só um: gere de 4 a 6 arrays reais cobrindo situações distintas do problema (a partir da descrição/título recebidos) — por exemplo: caso trivial/mínimo, caso típico do enunciado, caso de borda (tamanho mínimo válido, valores repetidos, etc.), caso que deveria dar um resultado "negativo" (`false`/inválido) e um caso maior. Não é preciso saber a resposta certa de cada caso (o problema ainda não foi resolvido) — só escolher entradas que exercitem partes diferentes da lógica:
 ```csharp
 using LeetCode.Utils;
 
@@ -149,16 +149,34 @@ namespace {Nome};
 
 public static class Runner
 {
+    // TODO: revisar/completar os casos de teste — cobrir caso trivial, caso típico,
+    // casos de borda e um caso que deveria ser "inválido"/negativo, se fizer sentido pro problema.
+    private static readonly int[][] CasosDeTeste =
+    [
+        [/* caso 1 */],
+        [/* caso 2 */],
+        [/* caso 3 */],
+    ];
+
     public static void Run()
     {
         ConsoleStepPrinter.Title("{Título}");
 
-        // TODO: definir a entrada de exemplo do problema e imprimir com ConsoleStepPrinter.
+        for (var i = 0; i < CasosDeTeste.Length; i++)
+        {
+            var entrada = CasosDeTeste[i];
 
-        InitialResolver.Resolver();
-        OptimizedResolver.Resolver();
+            ConsoleStepPrinter.Section($"Caso {i + 1}");
+            ConsoleStepPrinter.PrintArray(entrada, label: "entrada");
 
-        // TODO: comparar os resultados das duas soluções quando implementadas.
+            var inicial = InitialResolver.Resolver(entrada);
+            ConsoleStepPrinter.Result("Inicial", inicial);
+
+            var otimizado = OptimizedResolver.Resolver(entrada);
+            ConsoleStepPrinter.Result("Otimizado", otimizado);
+
+            // TODO: comparar os resultados das duas soluções quando implementadas.
+        }
     }
 }
 ```
@@ -186,6 +204,6 @@ Rode `dotnet build` na raiz para confirmar que a solução compila (os `NotImple
 
 ## O que NÃO fazer
 
-- Não implemente a lógica de resolução do problema em `InitialResolver.cs`/`OptimizedResolver.cs` — deixe os `throw new NotImplementedException(...)`.
+- Não implemente a lógica de resolução do problema em `InitialResolver.cs`/`OptimizedResolver.cs` — deixe os `throw new NotImplementedException(...)`. Gerar os *casos de teste* (as entradas) é diferente de resolver: é permitido e esperado; o que não vale é calcular/anotar qual seria a saída correta de cada caso.
 - Não preencha as seções `TODO` dos `.md` com conteúdo real — isso é trabalho do usuário depois que ele resolver o problema.
 - Não edite `LeetCode.sln` ou os `.csproj` manualmente quando um comando `dotnet` equivalente existir.
