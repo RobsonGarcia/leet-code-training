@@ -25,7 +25,20 @@ dotnet run --project Runner -- 001     # roda direto o desafio 001, sem passar p
 
 ## Como criar um novo desafio
 
-Use a skill `/init-challenge` para gerar a estrutura padrão (pasta, readme, `InitialResolver`/`OptimizedResolver` esqueletos, `Runner.cs` e o registro no menu) sem resolver o problema — a resolução fica por conta de quem está treinando.
+Use a skill [`init-challenge`](.claude/skills/init-challenge/SKILL.md) no Claude Code para gerar a estrutura padrão de um novo desafio automaticamente.
+
+```
+/init-challenge Duas Somas: dado um array e um alvo, encontrar dois números que somam ao alvo
+```
+
+Passe o título do desafio (e, se quiser, uma descrição curta) como argumento. Se não passar nada, a skill pergunta o título e a descrição antes de continuar. Ela então:
+
+- Descobre o próximo número de 3 dígitos (`NNN`) e cria a pasta `NNN-slug-do-desafio/`.
+- Gera `readme.md`, `InitialResolver.cs`/`.md` e `OptimizedResolver.cs`/`.md` e `Runner.cs`, todos como esqueleto (sem resolver o problema).
+- Registra o novo projeto no `LeetCode.sln` e como referência do `Runner/Runner.csproj`.
+- Adiciona o desafio à lista de `desafios` em `Runner/Program.cs`, para já aparecer no menu.
+
+A resolução em si (implementar `InitialResolver`/`OptimizedResolver` e preencher os `TODO`s) fica por conta de quem está treinando.
 
 ## Índice de desafios
 

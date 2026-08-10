@@ -3,6 +3,7 @@
   <ItemGroup>
     <ProjectReference Include="..\Utils\LeetCode.Utils.csproj" />
     <ProjectReference Include="..\001-maior-area-armazenar-agua-array-inteiro\MaiorAreaArmazenarAgua.csproj" />
+    <ProjectReference Include="..\002-valid-mountain-array\ValidMountainArray.csproj" />
   </ItemGroup>
 
   <PropertyGroup>

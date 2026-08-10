@@ -3,6 +3,7 @@ using LeetCode.Utils;
 var desafios = new List<Desafio>
 {
     new(1, "Maior Área para Armazenar Água", MaiorAreaArmazenarAgua.Runner.Run),
+    new(2, "Valid Mountain Array", ValidMountainArray.Runner.Run),
 };
 
 if (args.Length > 0 && int.TryParse(args[0], out var numeroArg))
