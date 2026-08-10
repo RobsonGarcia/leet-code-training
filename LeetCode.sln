@@ -1,0 +1,68 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Utils", "Utils", "{F904F79D-75D5-4918-E32F-904F3CF671B2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LeetCode.Utils", "Utils\LeetCode.Utils.csproj", "{11EB2856-995E-4F41-BADC-65D0B82F0F21}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaiorAreaArmazenarAgua", "001-maior-area-armazenar-agua-array-inteiro\MaiorAreaArmazenarAgua.csproj", "{5E23CC92-B5EF-4C2A-BB6F-E5FEFECFADF1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Runner", "Runner\Runner.csproj", "{9B37E19F-132F-4F60-9299-822E42ECFC76}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{11EB2856-995E-4F41-BADC-65D0B82F0F21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11EB2856-995E-4F41-BADC-65D0B82F0F21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11EB2856-995E-4F41-BADC-65D0B82F0F21}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{11EB2856-995E-4F41-BADC-65D0B82F0F21}.Debug|x64.Build.0 = Debug|Any CPU
+		{11EB2856-995E-4F41-BADC-65D0B82F0F21}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{11EB2856-995E-4F41-BADC-65D0B82F0F21}.Debug|x86.Build.0 = Debug|Any CPU
+		{11EB2856-995E-4F41-BADC-65D0B82F0F21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11EB2856-995E-4F41-BADC-65D0B82F0F21}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11EB2856-995E-4F41-BADC-65D0B82F0F21}.Release|x64.ActiveCfg = Release|Any CPU
+		{11EB2856-995E-4F41-BADC-65D0B82F0F21}.Release|x64.Build.0 = Release|Any CPU
+		{11EB2856-995E-4F41-BADC-65D0B82F0F21}.Release|x86.ActiveCfg = Release|Any CPU
+		{11EB2856-995E-4F41-BADC-65D0B82F0F21}.Release|x86.Build.0 = Release|Any CPU
+		{5E23CC92-B5EF-4C2A-BB6F-E5FEFECFADF1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E23CC92-B5EF-4C2A-BB6F-E5FEFECFADF1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E23CC92-B5EF-4C2A-BB6F-E5FEFECFADF1}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{5E23CC92-B5EF-4C2A-BB6F-E5FEFECFADF1}.Debug|x64.Build.0 = Debug|Any CPU
+		{5E23CC92-B5EF-4C2A-BB6F-E5FEFECFADF1}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{5E23CC92-B5EF-4C2A-BB6F-E5FEFECFADF1}.Debug|x86.Build.0 = Debug|Any CPU
+		{5E23CC92-B5EF-4C2A-BB6F-E5FEFECFADF1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E23CC92-B5EF-4C2A-BB6F-E5FEFECFADF1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E23CC92-B5EF-4C2A-BB6F-E5FEFECFADF1}.Release|x64.ActiveCfg = Release|Any CPU
+		{5E23CC92-B5EF-4C2A-BB6F-E5FEFECFADF1}.Release|x64.Build.0 = Release|Any CPU
+		{5E23CC92-B5EF-4C2A-BB6F-E5FEFECFADF1}.Release|x86.ActiveCfg = Release|Any CPU
+		{5E23CC92-B5EF-4C2A-BB6F-E5FEFECFADF1}.Release|x86.Build.0 = Release|Any CPU
+		{9B37E19F-132F-4F60-9299-822E42ECFC76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B37E19F-132F-4F60-9299-822E42ECFC76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B37E19F-132F-4F60-9299-822E42ECFC76}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{9B37E19F-132F-4F60-9299-822E42ECFC76}.Debug|x64.Build.0 = Debug|Any CPU
+		{9B37E19F-132F-4F60-9299-822E42ECFC76}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{9B37E19F-132F-4F60-9299-822E42ECFC76}.Debug|x86.Build.0 = Debug|Any CPU
+		{9B37E19F-132F-4F60-9299-822E42ECFC76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B37E19F-132F-4F60-9299-822E42ECFC76}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B37E19F-132F-4F60-9299-822E42ECFC76}.Release|x64.ActiveCfg = Release|Any CPU
+		{9B37E19F-132F-4F60-9299-822E42ECFC76}.Release|x64.Build.0 = Release|Any CPU
+		{9B37E19F-132F-4F60-9299-822E42ECFC76}.Release|x86.ActiveCfg = Release|Any CPU
+		{9B37E19F-132F-4F60-9299-822E42ECFC76}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{11EB2856-995E-4F41-BADC-65D0B82F0F21} = {F904F79D-75D5-4918-E32F-904F3CF671B2}
+		{5E23CC92-B5EF-4C2A-BB6F-E5FEFECFADF1} = {F904F79D-75D5-4918-E32F-904F3CF671B2}
+	EndGlobalSection
+EndGlobal
