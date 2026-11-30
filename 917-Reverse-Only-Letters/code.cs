@@ -25,40 +25,29 @@ public class Solution {
     public string ReverseOnlyLetters(string s) {
         
         // two pointers to adjuste act on left and rigth
-        var leftPointer = 0;
-        var rightPointer = s.Length -1;
         var mChar = s.ToCharArray();
-        Console.WriteLine("");
+        var leftPointer = 0;
+        var rightPointer = mChar.Length -1;
 
 
         // run until leftPointer and rightPoint don't colide
         while(leftPointer < rightPointer)
         {
 
-            var leftIsChar = char.IsAsciiLetter(s[leftPointer]); 
-            var rightIsChar = char.IsAsciiLetter(s[rightPointer]); 
+            var leftIsChar = char.IsAsciiLetter(mChar[leftPointer]); // (mChar[leftPointer] >= 'a' && mChar[leftPointer] <= 'z') && (mChar[leftPointer] >= 'A' && mChar[leftPointer] <= 'Z')
+            var rightIsChar = char.IsAsciiLetter(mChar[rightPointer]); // (mChar[rightPointer] >= 'a' && mChar[rightPointer] <= 'z') && (mChar[rightPointer] >= 'A' && mChar[rightPointer] <= 'Z')
 
             if (leftIsChar &&  rightIsChar )
             {
-                // the two pointers have character and need to change your positions
-                s = string.Concat(s[0..leftPointer] , s[rightPointer], s[(leftPointer+1)..rightPointer], s[leftPointer], s[(rightPointer+1)..]);
-
-                // solution with char array - esier to change positions
                 (mChar[leftPointer], mChar[rightPointer]) = (mChar[rightPointer], mChar[leftPointer]);
-
             }
 
-            // i need do adjust all the pointer
             leftPointer += leftIsChar && !rightIsChar ? 0 : 1;
             rightPointer -= rightIsChar && !leftIsChar ? 0 : 1;
 
         }
 
-        Console.WriteLine(String.Join("", mChar));
-        Console.WriteLine(s);
-        Console.WriteLine("----");
-
-        return s;
+        return new string(mChar);
 
 
     }
